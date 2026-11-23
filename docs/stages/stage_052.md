@@ -1,0 +1,19 @@
+# Stage 52: Capture sync boundary notes
+
+Project: EventCheckin
+
+## Change intent
+
+This stage keeps the utility moving in a small, reviewable increment. The codebase remains local-first,
+testable, and easy to inspect from the command line.
+
+## Checklist
+
+- Review the current command set before adding more surface area.
+- Keep JSON data readable and deterministic.
+- Preserve the smoke tests as a fast safety check.
+- Leave notes that make the next stage easier to continue.
+
+## Notes
+
+The active package version is `0.52.0`. This stage focuses on: capture sync boundary notes.
