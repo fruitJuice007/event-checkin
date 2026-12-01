@@ -2,8 +2,8 @@
 
 EventCheckin is a small local command-line utility that grows in focused stages.
 
-Current stage: 55
-Latest focus: Add sample data notes
+Current stage: 56
+Latest focus: Record dependency notes
 
 ## Goals
 

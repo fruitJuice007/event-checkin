@@ -1,11 +1,10 @@
 # EventCheckin Stage Roadmap
 
-Current stage: 55
+Current stage: 56
 Target stages: 75
 
 ## Upcoming Focus
 
-- Stage 55: Add sample data notes
 - Stage 56: Record dependency notes
 - Stage 57: Add contribution notes
 - Stage 58: Describe roadmap risks
@@ -13,3 +12,4 @@ Target stages: 75
 - Stage 60: Document refactor plan
 - Stage 61: Capture naming cleanup
 - Stage 62: Add schema notes
+- Stage 63: Describe state lifecycle
